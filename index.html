@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+    <title>College webside</title>
+</head>
+
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="./image/logo.jpg"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hidemenu()"></i>
+
+                <ul>
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./about page.html">ABOUT</a></li>
+                    <li><a href="./cources.html">COURCES</a></li>
+                    <li><a href="./blog.html">BLOG</a></li>
+                    <li><a href="./Contact us.html">CONTACT US</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showmenu()"></i>
+
+        </nav>
+        <div class="text-box">
+            <h1>WORLD BEST UNIVERSITY</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing <br> Veniam quis autem, ut cta provident </p>
+            <a href="" class="hero-btn">Visit Us To Know More</a>
+        </div>
+    </section>
+   
+    <section class="campus">
+        <h1>Campuses Around The World</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, et minima! Rerum quisquam</p>
+        <div class="row">
+            <div class="campus-col">
+                <img src="./image/calofornia.jpg">
+                <div class="layer">
+                    <h3>California</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="./image/london.jpg">
+                <div class="layer">
+                    <h3>London</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="./image/dublin.jpg">
+                <div class="layer">
+                    <h3>Dublin</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+    <hr>
+    <section class="testimonial">
+        <h1>Students Review</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, et minima! Rerum quisquam</p>
+   
+    <div class="row">
+        <div class="testimonial-col">
+            <img src="./image/profine2.jpg" alt="">
+            <div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto adipisci at maxime mollitia delectus omnis culpa earum doloremque fuga placeat ullam ut aliquam, dignissimos</p>
+            <h3>Cristiano Ronaldo</h3>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half-o" ></i>
+        </div>
+        </div>
+        <div class="testimonial-col">
+            <img src="./image/profine1.jpg" alt="">
+            <div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto adipisci at maxime mollitia delectus omnis culpa earum doloremque fuga placeat ullam ut aliquam, dignissimos </p>
+            <h3>Marina Fernandez</h3>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half-o"></i>
+        </div>
+        </div>
+    </section>
+    </div>
+    <section class="cta">
+        <h1>Enroll For  Various Online Cources From <br> Anywhere In The World</h1>
+        <a href="" class="hero-btn">Contact Us</a>
+    </section>
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eius ut, praesentium ratione exercitationem sit id laudantium <br>  aperiam molestias neque esse quibusdam illum? Aspernatur delectus 
+        </p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>Made <i class="fa fa-heart-o"> </i> With Anubhav </p>
+    </section>
+
+
+
+
+
+
+    <script>
+        let navLinks = document.getElementById("navLinks");
+        function hidemenu() {
+            navLinks.style.right = "-200px"
+        }
+        function showmenu() {
+            navLinks.style.right = "0px"
+        }
+
+    </script>
+</body>
+
+</html>
